@@ -1,0 +1,52 @@
+SYNTRIX PC OPTIMIZER - END USER LICENSE AGREEMENT
+
+Last updated: 2026-05-29
+
+Please read this agreement carefully before installing or using Syntrix PC
+Optimizer ("the Software"). By installing or using the Software you agree to
+these terms.
+
+1. LICENSE
+   The Software is provided in two tiers:
+   - Free: the core tools (System Monitor, Junk Cleaner, manual RAM optimize,
+     Startup Manager) are free to use with no time limit.
+   - Syntrix Pro: additional features (per-game optimization profiles, auto-apply
+     on game launch, and automatic RAM optimization) require an active paid
+     subscription. Your Pro subscription is personal to you and may be activated
+     on your own computers.
+
+2. SUBSCRIPTIONS, BILLING AND REFUNDS
+   Syntrix Pro is sold as a recurring subscription through a third-party
+   storefront, which acts as merchant of record and handles payment, applicable
+   taxes, receipts, renewals and cancellations. You may cancel at any time
+   through the storefront; cancellation stops future renewals and Pro remains
+   active until the end of the paid period. Refund requests are handled under the
+   storefront's refund policy.
+
+3. WHAT THE SOFTWARE DOES
+   The Software makes changes to your system at your direction - for example
+   deleting temporary/cache files, trimming process memory, changing the active
+   power plan, and writing certain registry values for game profiles. You choose
+   which actions to run. A system restore point can be created before large
+   cleanups (see Settings). You are responsible for ensuring you have backups of
+   important data.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+5. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHORS SHALL NOT BE LIABLE FOR
+   ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+   OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OF THE SOFTWARE.
+
+6. PRIVACY
+   The Software does not collect analytics or telemetry. The only network
+   request it makes is to validate your Syntrix Pro license key with the
+   storefront. See PRIVACY.md for details.
+
+7. CHANGES
+   These terms may be updated in future versions. Continued use after an update
+   constitutes acceptance of the revised terms.
