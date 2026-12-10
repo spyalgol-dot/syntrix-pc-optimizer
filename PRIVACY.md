@@ -1,6 +1,6 @@
 # Syntrix PC Optimizer — Privacy Policy
 
-_Last updated: 2026-05-29_
+_Last updated: 2026-12-11_
 
 Syntrix PC Optimizer is built to respect your privacy. It is a local desktop tool.
 
@@ -9,7 +9,22 @@ Syntrix PC Optimizer is built to respect your privacy. It is a local desktop too
 **Nothing for analytics or advertising.** The app contains no telemetry, no
 usage tracking, no ad SDKs, and no bundled third-party software.
 
-## The only network request
+## When the app goes online
+
+Syntrix PC Optimizer makes two kinds of network request. Neither sends your
+personal files, system information or browsing data.
+
+### 1. Update checks (GitHub)
+
+The app checks GitHub, where Syntrix is published
+(`https://github.com/spyalgol-dot/syntrix-pc-optimizer`), to see whether a newer
+version is available. When you choose to update, it downloads the new installer
+from GitHub and checks the file's SHA-256 checksum before installing it.
+
+Like any website, GitHub receives your IP address and the request itself when
+this happens. GitHub's own privacy statement covers what GitHub does with that.
+
+### 2. Pro license verification (Gumroad)
 
 When you activate **Syntrix Pro**, the app sends your **license key** and the
 **product id** to the storefront's license-verification endpoint
@@ -20,10 +35,9 @@ subscription is active. This happens:
 - periodically (about once a day) while the app is running, to confirm the
   subscription is still active.
 
-The response only tells the app whether the subscription is valid/active. No
-personal files, system information, or browsing data are ever transmitted.
+The response only tells the app whether the subscription is valid/active.
 
-If you never activate Pro, the app makes **no network requests at all**.
+If you never activate Pro, the app makes no license requests.
 
 ## What stays on your PC
 
