@@ -4,7 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Syntrix PC Optimizer — clean, monitor, and tune your Windows PC</title>
-<meta name="description" content="A clean, modern Windows optimizer: junk cleaner, RAM optimizer, startup manager, live system monitor, and per-game optimization." />
+<meta name="description" content="A clean, modern Windows optimizer: junk cleaner, RAM optimizer, startup manager, live system monitor, diagnostics, repair tools and per-game optimization." />
+<meta property="og:title" content="Syntrix PC Optimizer" />
+<meta property="og:description" content="Clean junk, free RAM, fix stutter and tune your games on Windows 10/11. Free, no ads, no telemetry." />
+<meta property="og:type" content="website" />
 <style>
   :root{
     --bg:#0b1212; --surface:#0e1818; --surface2:#142222; --stroke:#1f3030;
@@ -27,7 +30,11 @@
   section{padding:34px 0;border-top:1px solid var(--stroke)}
   h2{font-size:26px;margin:0 0 18px}
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  @media(max-width:720px){.cols{grid-template-columns:1fr}}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:720px){.cols,.grid3{grid-template-columns:1fr}}
+  .feat h3{font-size:17px}
+  .feat p{margin:0;color:var(--muted);font-size:15px}
+  .small{color:var(--muted);font-size:13px;margin-top:14px}
   .card{background:var(--surface);border:1px solid var(--stroke);border-radius:12px;padding:22px}
   .card h3{margin:0 0 10px;font-size:19px}
   .card.pro{border-color:var(--accent)}
@@ -48,8 +55,39 @@
         <a class="btn primary" href="https://github.com/spyalgol-dot/syntrix-pc-optimizer/releases/latest/download/Syntrix-Setup.exe">Download for Windows</a>
         <a class="btn ghost" href="https://playstix.gumroad.com/l/htpdy">Get Pro</a>
       </div>
-      <p style="color:var(--muted);font-size:13px;margin-top:14px">Free version • Windows 10/11 64-bit • ~55 MB installer</p>
+      <p class="small">Free version • Windows 10/11 64-bit • ~56 MB installer •
+        <a href="https://github.com/spyalgol-dot/syntrix-pc-optimizer/releases">Release notes</a></p>
     </header>
+
+    <section>
+      <h2>Built to fix what actually slows you down</h2>
+      <div class="grid3">
+        <div class="card feat">
+          <h3>Diagnostics</h3>
+          <p>Finds what is really costing you latency and stutter, like a 144&nbsp;Hz screen stuck at 60&nbsp;Hz, Game DVR or the wrong power plan. One-click <strong>Fix</strong>, <strong>Fix all</strong> with a restore point first, and <strong>Undo</strong>.</p>
+        </div>
+        <div class="card feat">
+          <h3>Repair</h3>
+          <p>Runs installed apps' own repair, DISM and SFC with a live log, plus quick fixes: restart Explorer, reset the Store cache, flush DNS, reset the network stack or Windows Update.</p>
+        </div>
+        <div class="card feat">
+          <h3>Disk Space Analyzer</h3>
+          <p>Scan any drive, see the biggest folders and files, drill in with a double-click and delete safely to the Recycle Bin.</p>
+        </div>
+        <div class="card feat">
+          <h3>Live dashboard</h3>
+          <p>CPU and RAM sparklines, network speed, GPU temperature, top processes and a colour-coded health score, with almost no extra load.</p>
+        </div>
+        <div class="card feat">
+          <h3>Safe game tweaks</h3>
+          <p>Per-game tweaks matched to the real game executable. Tweaks that can cause stutter carry a clear warning before you switch them on.</p>
+        </div>
+        <div class="card feat">
+          <h3>Updates built in</h3>
+          <p>One-click updates from inside the app, with each installer's checksum checked before it runs.</p>
+        </div>
+      </div>
+    </section>
 
     <section>
       <h2>What's inside</h2>
@@ -58,9 +96,11 @@
           <h3>Free, forever</h3>
           <ul>
             <li>Junk Cleaner — every category, no limits</li>
-            <li>Live System Monitor (CPU / RAM / disk / GPU)</li>
+            <li>Live System Monitor (CPU / RAM / disk / GPU, network, GPU temperature)</li>
             <li>Manual RAM optimize</li>
             <li>Startup Manager (enable / disable / remove)</li>
+            <li>Disk Space Analyzer</li>
+            <li>Repair tools and Diagnostics with one-click fixes</li>
           </ul>
         </div>
         <div class="card pro">
@@ -81,14 +121,24 @@
         Syntrix PC Optimizer isn't code-signed yet, so Windows SmartScreen may show
         <em>"Windows protected your PC"</em> the first time you run the installer. This is
         expected for a new independent app. To continue, click <strong>More info</strong> →
-        <strong>Run anyway</strong>. The app contains no bundled software, ads, or telemetry.
+        <strong>Run anyway</strong>. If Norton quarantines it, open Norton → <strong>Security History</strong>
+        → find Syntrix → <strong>Restore &amp; exclude</strong>.
+        The app contains no bundled software, ads, or telemetry. It only goes online to check
+        for updates on GitHub and, if you use Pro, to verify your license.
+      </div>
+      <div class="note" style="margin-top:14px">
+        <strong>Check your download.</strong> Each release includes a SHA-256 checksum
+        (<a href="https://github.com/spyalgol-dot/syntrix-pc-optimizer/releases/latest/download/Syntrix-Setup.exe.sha256">Syntrix-Setup.exe.sha256</a>).
+        In PowerShell, run <code>Get-FileHash .\Syntrix-Setup.exe -Algorithm SHA256</code>
+        in your Downloads folder and compare the two. You can also scan the installer on
+        <a href="https://www.virustotal.com">VirusTotal</a>.
       </div>
     </section>
 
     <footer>
       <p>
         <a href="EULA.txt">License (EULA)</a> &nbsp;•&nbsp;
-        <a href="PRIVACY.md">Privacy Policy</a>
+        <a href="https://github.com/spyalgol-dot/syntrix-pc-optimizer/blob/main/PRIVACY.md">Privacy Policy</a>
       </p>
       <p>© 2026 Syntrix. Windows is a trademark of Microsoft Corporation.</p>
     </footer>
